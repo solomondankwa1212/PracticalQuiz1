@@ -30,7 +30,7 @@ header {
     position: relative;
     width: 640px;
     height: 140px;
-    background-image: url('/img/header.jpg');
+    background-image: url('../img/header.jpg');
     padding: 30px 20px;
 
 }
@@ -51,7 +51,7 @@ header p {
 section {
     width: 640px;
     display: flex;
-    background-image: url('/img/page_bg.jpg');
+    background-image: url('../img/page_bg.jpg');
 }
 
 section .left-side {
@@ -108,7 +108,7 @@ footer {
     color: #fcf8e3;
     width: 640px;
     height: 70px;
-    background-image: url('/img/footer.jpg');
+    background-image: url('../img/footer.jpg');
     display: flex;
     justify-content: center;
     align-items: center;
